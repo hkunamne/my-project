@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EventHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1> EventHub</h1>
+    <p>Browse events, book seats & manage your reservations — all in one place.</p>
+  </header>
+
+
+  <section class="dashboard">
+    <div class="card"> <h3>EVENTS</h3><p id="stat-events">0</p> </div>
+    <div class="card"> <h3>BOOKINGS</h3><p id="stat-bookings">0</p> </div>
+    <div class="card"> <h3>SEATS BOOKED</h3><p id="stat-seats">0</p> </div>
+    <div class="card"> <h3>REVENUE</h3><p id="stat-revenue">$0.00</p> </div>
+  </section>
+
+
+  <section class="search-filter">
+    <input type="text" id="searchInput" placeholder="🔎 Search events...">
+    <select id="categoryFilter">
+      <option value="All">All</option>
+      <option value="Music">Music</option>
+      <option value="Technology">Technology</option>
+      <option value="Food">Food</option>
+    </select>
+  </section>
+
+  <main class="main-content">
+
+
+    <section class="events-section">
+      <h2>Events</h2>
+      <div id="event-list" class="event-grid"></div>
+    </section>
+
+
+    <aside class="records-section">
+      <h2>Booking Records</h2>
+      <div id="booking-records"></div>
+    </aside>
+
+  </main>
+
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+
